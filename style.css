@@ -1,0 +1,22 @@
+html,body{margin:0;height:100%;overflow:hidden;font-family:system-ui,sans-serif;background:linear-gradient(#08112d,#2d0d4d);color:#fff}
+#fx,#stars{position:fixed;inset:0}
+.star{position:absolute;width:2px;height:2px;background:#fff;border-radius:50%;animation:twinkle 2s infinite alternate}
+@keyframes twinkle{to{opacity:.2;transform:scale(2)}}
+.card{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);padding:2rem;text-align:center;
+background:rgba(255,255,255,.08);backdrop-filter:blur(12px);border-radius:24px;box-shadow:0 0 40px rgba(255,255,255,.15);width:min(90vw,700px)}
+h1{text-shadow:0 0 15px hotpink}
+#type{min-height:4rem;line-height:1.6}
+button{padding:14px 28px;border:none;border-radius:30px;font-size:1rem;background:#ff4d94;color:#fff;cursor:pointer}
+button:hover{transform:scale(1.05)}
+.cake{position:relative;margin:30px auto;width:180px;height:170px}
+.layer{position:absolute;left:50%;transform:translateX(-50%);border-radius:12px}
+.bot{bottom:0;width:180px;height:60px;background:#ff9dc9}
+.mid{bottom:50px;width:145px;height:55px;background:#ff78b2}
+.top{bottom:95px;width:110px;height:45px;background:#ff5ea2}
+.candle{position:absolute;left:85px;top:10px;width:10px;height:35px;background:#fff}
+.flame{position:absolute;left:83px;top:-10px;width:14px;height:20px;background:gold;border-radius:50%;box-shadow:0 0 18px gold;animation:flicker .15s infinite alternate}
+@keyframes flicker{to{transform:scale(.8)}}
+.balloon,.heart{position:fixed;bottom:-80px;pointer-events:none}
+.balloon{width:40px;height:55px;border-radius:50%}
+.balloon:after{content:'';position:absolute;left:19px;top:55px;width:2px;height:50px;background:#fff}
+.heart{font-size:20px}
